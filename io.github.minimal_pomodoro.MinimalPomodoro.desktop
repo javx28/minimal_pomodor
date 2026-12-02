@@ -1,0 +1,12 @@
+# Lanzador para instalar junto al ejecutable de Cargo.
+[Desktop Entry]
+Type=Application
+Name=Minimal Pomodoro
+Comment=Temporizador de estudio y descanso
+Exec=minimal-pomodoro
+Icon=appointment-soon
+Terminal=false
+Categories=Utility;GTK;
+Keywords=Pomodoro;Estudio;Temporizador;
+StartupNotify=true
+StartupWMClass=io.github.minimal_pomodoro.MinimalPomodoro

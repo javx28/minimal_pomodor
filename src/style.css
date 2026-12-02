@@ -1,0 +1,93 @@
+/* Superficies y controles de la ventana de Pomodoro. */
+window.pomodoro {
+    background: transparent;
+    color: #f4f4f6;
+}
+
+.panel {
+    background: rgba(18, 18, 22, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 20px;
+}
+
+.time {
+    color: #f4f4f6;
+    font-family: monospace;
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.mode {
+    color: rgba(244, 244, 246, 0.8);
+    font-size: 11px;
+}
+
+.controls {
+    opacity: 0;
+}
+
+.controls.hover, .controls:focus-within, .controls.menu-open {
+    opacity: 1;
+}
+
+.controls button {
+    min-width: 32px;
+    min-height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #f4f4f6;
+    box-shadow: none;
+}
+
+.controls button:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.controls button:focus-visible, .settings button:focus-visible,
+.settings checkbutton:focus-visible {
+    outline: 2px solid #f4d478;
+    outline-offset: -2px;
+}
+
+popover.settings > contents, popover.settings > arrow {
+    background-color: #232328;
+    color: #f4f4f6;
+    border: 1px solid #434349;
+}
+
+popover.settings > contents {
+    border-radius: 14px;
+    padding: 13px;
+}
+
+.settings .heading {
+    font-weight: 600;
+}
+
+.settings button.swatch {
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    background-image: none;
+    box-shadow: none;
+    min-width: 23px;
+    min-height: 23px;
+    padding: 0;
+}
+
+.settings button.swatch:hover {
+    border-color: #232328;
+}
+
+.settings button.swatch:focus-visible {
+    outline-color: #232328;
+}
+
+.settings .yellow { background-color: #f4d478; }
+.settings .purple { background-color: #bd9df5; }
+.settings .green  { background-color: #85d9a2; }
+.settings .cyan   { background-color: #74dae4; }
+.settings .orange { background-color: #ffab71; }
+.settings .red    { background-color: #ff858c; }
+.settings .white  { background-color: #f4f4f6; }
